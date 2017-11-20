@@ -1,5 +1,5 @@
 # District Documentation
-**All Status function are defined in TBAdistrict.hpp and thus require `#include TBAdistrict.hpp` before use.**
+**All District function are defined in TBAdistrict.hpp and thus require `#include TBAdistrict.hpp` before use.**
 ## General
 The district functions are used for gathering data on specific FRC districts. They generally gather data concerning a districts events or teams. The functions themselves have examples [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples) that demonstrate their use by writing the data they gather to the standard output stream. The status functions are used in examples 4-5. 
 ## Required Input
