@@ -1,5 +1,5 @@
 # iosVer
-**This function is used in Example02.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
+**This function is used in Example02.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API#access-tokenauth-key)**
 ## Use
 Writes the current version of the TBA ios app to a string
 ## Definition
