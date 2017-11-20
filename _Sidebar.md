@@ -17,7 +17,7 @@
 
 ***
 
-[Event Documentation]()
+[Event Documentation](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Event-Documentation)
 * []() 
 * []()  
 * []()  
@@ -26,7 +26,7 @@
 
 ***
 
-[Team Documentation]()
+[Team Documentation](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Team-Documentation)
 * []() 
 * []() 
 * []() 
@@ -35,7 +35,7 @@
 
 ***
 
-[Match Documentation]()
+[Match Documentation](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Match-Documentation)
 * []() 
 * []()
 * []()
