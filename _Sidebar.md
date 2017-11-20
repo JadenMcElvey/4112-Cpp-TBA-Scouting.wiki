@@ -5,9 +5,9 @@
 ***
 
 [TBA Status Documentation](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Status-Doc)
-* [Android App Version]()
-* [IOS App Version]()
-* [Current FRC Season]()
+* [Android App Version](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Android-Version)
+* [IOS App Version](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/IOS-Version)
+* [Current FRC Season](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/FRC-Season)
 
 ***
 
