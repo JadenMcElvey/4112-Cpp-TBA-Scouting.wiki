@@ -1,5 +1,6 @@
 # Access Token
-Also an access token is needed to use the TBA read API and detailed instructions for getting one are located [here](https://www.thebluealliance.com/apidocs#apiv3). When using the key in your project it should be written to a string variable as `?X-TBA-Auth-Key=YourKeyHere` so that it can be passed to the necessary functions.
+Also an access token is needed to use the TBA read API and detailed instructions for getting one are located [here](https://www.thebluealliance.com/apidocs#apiv3). When using the key in your project it should be written to a string variable as  
+`?X-TBA-Auth-Key=YourKeyHere` so that it can be passed to the necessary functions.
 # Documentation
 ## TBA API 
 The full documentation on TBA API V3 is located [here](https://www.thebluealliance.com/apidocs) and [here](https://www.thebluealliance.com/apidocs/v3). This information is useful but most of it is unnecessary when using this project.
