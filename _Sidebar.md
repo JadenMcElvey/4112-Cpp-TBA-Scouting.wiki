@@ -3,7 +3,7 @@
 
 ***
 
-[TBA Status Documentation](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Status-Example)
+[TBA Status Documentation](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Status-Doc)
 * [Android App Version]()
 * [IOS App Version]()
 * [Current FRC Season]()
