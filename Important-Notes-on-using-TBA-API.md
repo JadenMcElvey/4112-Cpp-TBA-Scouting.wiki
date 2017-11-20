@@ -18,3 +18,6 @@ All examples use the following placeholder values except where otherwise stated.
 * 2017 Gainsevile, GA Event (2017gagai)
 * 2017 Gainseville Match 9 (2017gagai_qm9)
 * FRC Team 4112 (frc4112)
+# Acknowledgments
+* [jpbarrette](https://github.com/jpbarrette) - creator of cURLpp
+* [Daniel Stenberg](https://daniel.haxx.se) - head of the curl project
