@@ -3,8 +3,8 @@
 ## Use
 Writes the current version of the TBA android app to a string
 ## Definition
-`androidVer(curlpp::Easy& request, const std::string& Key, std::string& version);`
+`bool androidVer(curlpp::Easy& request, const std::string& Key, std::string& version);`
 ## Paramaters
 1. request: an object of type curlpp::Easy
 2. Key: the authorization Key as defined [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API)
-3. version: the string that the will be written to
+3. version: the string that will be written to
