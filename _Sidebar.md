@@ -1,5 +1,5 @@
 [**Home**](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki)  
-[**API Notes**](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API)  
+[**Important Notes**](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API)  
 [**Setup**](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Setup)
 
 ***
