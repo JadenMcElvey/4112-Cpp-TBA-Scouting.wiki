@@ -7,5 +7,5 @@ Writes the current version of the TBA ios app to a string
 **Defined in TBAstatus.hpp**
 ## Paramaters
 1. request: an object of type curlpp::Easy
-2. Key: the authorization Key as defined [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API)
+2. Key: the authorization Key as defined [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API#access-tokenauth-key)
 3. version: the string that will be written to
