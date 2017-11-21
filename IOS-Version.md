@@ -1,7 +1,7 @@
 # iosVer
 **This function is used in Example02.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
 ## Use
-Writes the current version of the TBA ios app to a string
+Writes the current version of the TBA ios app to a string. Returns true on success and false on failure.
 ## Definition
 `bool iosVer(curlpp::Easy& request, const std::string& Key, std::string& version);`  
 **Defined in TBAstatus.hpp**
