@@ -12,8 +12,8 @@
 ***
 
 [District Documentation](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/District-Documentation)
-* [District Event Keys]()
-* [District Team Keys]()
+* [District Event Keys](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/District-Events)
+* [District Team Keys](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/District-Teams)
 
 ***
 
