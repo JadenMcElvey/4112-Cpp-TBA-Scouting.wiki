@@ -18,11 +18,11 @@
 ***
 
 [Event Documentation](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Event-Documentation)
-* [Team Keys at Event]() 
-* [OPRs at Event]()  
-* [DPRs at Event]()  
-* [CCWMs at Event]() 
-* [Match Keys at Events]() 
+* [Team Keys at Event](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Teams-at-Event) 
+* [OPRs at Event](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/OPR)  
+* [DPRs at Event](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/DPR)  
+* [CCWMs at Event](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/CCWM) 
+* [Match Keys at Events](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Matches-at-Events) 
 
 ***
 
