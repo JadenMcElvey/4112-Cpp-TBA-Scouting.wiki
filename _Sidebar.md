@@ -27,11 +27,11 @@
 ***
 
 [Team Documentation](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Team-Documentation)
-* [Team's District Key]() 
-* [Team's Event Keys]() 
-* [Team's Season Event Keys]() 
-* [Team's Match Keys]()  
-* [Team's Awards]() 
+* [Team's District Key](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Team's-District) 
+* [Team's Event Keys](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Team's-Events) 
+* [Team's Season Event Keys](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/year-team-events) 
+* [Team's Match Keys](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/team-matches-at-event)  
+* [Team's Awards](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/team-awards) 
 
 ***
 
