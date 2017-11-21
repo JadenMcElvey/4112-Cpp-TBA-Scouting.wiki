@@ -3,9 +3,9 @@
 ## Use
 Writes the current version of the TBA ios app to a string. Returns true on success and false on failure.
 ## Definition
-`bool iosVer(curlpp::Easy& request, const std::string& Key, std::string& version);`  
+`bool iosVer(curlpp::Easy& request, const std::string& AuthKey, std::string& version);`  
 **Defined in TBAstatus.hpp**
 ## Paramaters
 1. request: an object of type curlpp::Easy
-2. Key: the authorization Key as defined [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API#access-tokenauth-key)
+2. AuthKey: the authorization Key as defined [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API#access-tokenauth-key)
 3. version: the string that will be written to
