@@ -10,4 +10,4 @@ Writes whether or not a team won a match to a boolean variable. Returns true on 
 2. AuthKey: the authorization Key as defined [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API#access-tokenauth-key)
 3. matchKey: the match key
 4. teamKey: the team key
-5. win: the boolean variable that the outcome will be written to; true if the team won false of the team lost
+5. win: the boolean variable that the outcome will be written to; true if the team won false if the team lost
