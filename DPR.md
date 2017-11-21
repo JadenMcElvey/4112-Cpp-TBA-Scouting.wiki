@@ -9,4 +9,4 @@ Writes pairs of team keys and dprs to a map that has first and second as strings
 1. request: an object of type curlpp::Easy
 2. AuthKey: the authorization Key as defined [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API#access-tokenauth-key)
 3. eventKey: the event key
-4. oprs: the map that teamkeys and dprs will be written to
+4. dprs: the map that teamkeys and dprs will be written to
