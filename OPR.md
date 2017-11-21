@@ -4,7 +4,7 @@
 Writes pairs of team keys and oprs to a map that has first and second as strings. Returns true on success and false on failure.
 ## Definition
 `bool opr(curlpp::Easy& request, const std::string& AuthKey, const std::string& eventKey, std::map<std::string, std::string>& oprs);`  
-**Defined in TBAdistrict.hpp**
+**Defined in TBAevent.hpp**
 ## Paramaters
 1. request: an object of type curlpp::Easy
 2. AuthKey: the authorization Key as defined [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API#access-tokenauth-key)
