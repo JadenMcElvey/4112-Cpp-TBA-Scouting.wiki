@@ -1,7 +1,7 @@
 # currentSeason
 **This function is used in Example03.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
 ## Use
-Writes the year of the current FRC season to a string
+Writes the year of the current FRC season to a string. Returns true on success and false on failure.
 ## Definition
 `bool currentSeason(curlpp::Easy& request, const std::string& Key, std::string& season);`  
 **Defined in TBAstatus.hpp**
