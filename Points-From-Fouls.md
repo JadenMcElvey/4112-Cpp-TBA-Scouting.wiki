@@ -1,7 +1,7 @@
 # foulPoints
 **This function is used in Example23.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
 ## Use
-Writes the number of total points scored to a strings. Returns true on success and false on failure.
+Writes the number of foul points scored to a strings. Returns true on success and false on failure.
 ## Definition
 `bool foulPoints(curlpp::Easy& request, const std::string& AuthKey, const std::string& matchKey, const std::string& teamKey, std::string& points);`  
 **Defined in TBAmatch.hpp**
