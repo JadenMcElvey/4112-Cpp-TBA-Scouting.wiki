@@ -4,7 +4,7 @@
 Writes all the match keys for all of a team's matches at an event to a vector of strings. Returns true on success and false on failure.
 ## Definition
 `bool teamMatchesAtEvent(curlpp::Easy& request, const std::string& AuthKey, const std::string& teamKey, const std::string& eventKey, std::vector<std::string>& matches);`  
-**Defined in TBAevent.hpp**
+**Defined in TBAteam.hpp**
 ## Paramaters
 1. request: an object of type curlpp::Easy
 2. AuthKey: the authorization Key as defined [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Important-Notes-on-using-TBA-API#access-tokenauth-key)
