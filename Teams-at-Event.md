@@ -3,7 +3,7 @@
 ## Use
 Writes all the team keys of an event to a vector of strings. Returns true on success and false on failure.
 ## Definition
-`bool teamsAtEvent(curlpp::Easy& request, const std::string& AuthKey, const std::string& eventKey, std::vector<std::string>& teams);););`  
+`bool teamsAtEvent(curlpp::Easy& request, const std::string& AuthKey, const std::string& eventKey, std::vector<std::string>& teams);`  
 **Defined in TBAdistrict.hpp**
 ## Paramaters
 1. request: an object of type curlpp::Easy
