@@ -1,5 +1,5 @@
 # teleopPoints
-**This function is used in Example19.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
+**This function is used in Example21.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
 ## Use
 Writes the number of teleop points scored to a strings. Returns true on success and false on failure.
 ## Definition
