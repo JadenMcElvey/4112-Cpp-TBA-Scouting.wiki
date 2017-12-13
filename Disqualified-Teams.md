@@ -1,5 +1,5 @@
 # disqualifiedTeams
-**This function is used in Example16.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
+**This function is used in Example18.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
 ## Use
 Writes all the teams disqualified in a match to a vector of strings. Returns true on success and false on failure.
 ## Definition
