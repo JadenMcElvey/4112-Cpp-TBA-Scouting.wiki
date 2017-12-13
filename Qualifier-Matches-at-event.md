@@ -3,7 +3,7 @@
 ## Use
 Writes all the qualifier match keys of an event to a vector of strings. Returns true on success and false on failure.
 ## Definition
-`bool matchesAtEvent(curlpp::Easy& request, const std::string& AuthKey, const std::string& eventKey, std::vector<std::string>& matches);`  
+`bool qualsAtEvent(curlpp::Easy& request, const std::string& AuthKey, const std::string& eventKey, std::vector<std::string>& matches);`  
 **Defined in TBAevent.hpp**
 ## Paramaters
 1. request: an object of type curlpp::Easy
