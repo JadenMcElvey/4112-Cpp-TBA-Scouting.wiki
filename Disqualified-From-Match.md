@@ -1,5 +1,5 @@
 # wasDisqualified
-**This function is used in Example17.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
+**This function is used in Example19.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
 ## Use
 Writes whether or not a team was disqualified from a match to a bool. Returns true on success and false on failure.
 ## Definition
