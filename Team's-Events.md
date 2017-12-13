@@ -1,5 +1,5 @@
 # teamEvents
-**This function is used in Example12.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
+**This function is used in Example13.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
 ## Use
 Writes a team's event keys to a vector of string. Returns true on success and false on failure.
 ## Definition
