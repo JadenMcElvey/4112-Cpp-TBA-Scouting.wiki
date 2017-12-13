@@ -1,5 +1,5 @@
 # winners
-**This function is used in Example24.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
+**This function is used in Example26.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
 ## Use
 Writes the winning team keys to a vector of strings. Returns true on success and false on failure.
 ## Definition
