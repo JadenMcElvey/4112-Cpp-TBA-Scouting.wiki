@@ -1,5 +1,5 @@
 # techFoulCount
-**This function is used in Example22.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
+**This function is used in Example24.cpp found [here](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/tree/master/Examples)**
 ## Use
 Writes the number of tech fouls made by a team to a string. Returns true on success and false on failure.
 ## Definition
