@@ -23,6 +23,7 @@
 * [DPRs at Event](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/DPR)  
 * [CCWMs at Event](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/CCWM) 
 * [Match Keys at Events](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Matches-at-Events) 
+* [Qual Keys at Events](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Qualifier-Matches-at-event) 
 
 ***
 
@@ -31,6 +32,7 @@
 * [Team's Event Keys](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Team's-Events) 
 * [Team's Season Event Keys](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Team's-Season-Events) 
 * [Team's Match Keys](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Team's-Matches)  
+* [Team's Q Match Keys](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Team's-Qualifier-Matches)  
 * [Team's Awards](https://github.com/JadenMcElvey/4112-Cpp-TBA-Scouting/wiki/Team's-Awards) 
 
 ***
